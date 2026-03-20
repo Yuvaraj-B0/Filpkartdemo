@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <!--
+        status="WARN" — this controls Log4j's OWN internal logging.
+        Set to WARN so Log4j doesn't spam the console with its own setup messages.
+    -->
+
+    <Appenders>
+
+        <!--
+            CONSOLE APPENDER
+            Prints log messages to the IntelliJ console / terminal.
+            Why PatternLayout? It formats each line with timestamp,
+            log level, class name, and message — much more useful
+            than a plain System.out.println.
+        -->
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%-5level] %logger{1} - %msg%n"/>
+            <!--
+                Pattern breakdown:
+                %d{HH:mm:ss.SSS}  → timestamp e.g. 14:32:05.123
+                [%-5level]        → log level padded to 5 chars e.g. [INFO ]
+                %logger{1}        → just the class name (not full package)
+                %msg              → your actual log message
+                %n                → newline
+            -->
+        </Console>
+
+        <!--
+            FILE APPENDER (Rolling)
+            Writes every log message to a file: logs/test-execution.log
+            Why RollingFile? It automatically creates a new log file
+            each test run (based on date/time), so old logs aren't overwritten.
+            This is critical for debugging failures from yesterday's run.
+        -->
+        <RollingFile name="FileAppender"
+                     fileName="logs/test-execution.log"
+                     filePattern="logs/archive/test-%d{yyyy-MM-dd-HH-mm}.log">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [%-5level] %logger{36} - %msg%n"/>
+            <!--
+                TriggeringPolicy: roll over to a new file on each JVM startup.
+                Why? Each mvn test run starts fresh — no mixing of old and new logs.
+            -->
+            <Policies>
+                <OnStartupTriggeringPolicy/>
+            </Policies>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!--
+            YOUR FRAMEWORK'S LOGGER
+            Captures everything at DEBUG level and above from your code.
+            DEBUG → INFO → WARN → ERROR → FATAL  (lowest to highest)
+            Setting DEBUG means you see ALL your log statements.
+            In production you'd set this to INFO to reduce noise.
+        -->
+        <Logger name="com.flipkart" level="DEBUG" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <!--
+            THIRD-PARTY LIBRARIES (Selenium, Cucumber, WebDriverManager)
+            Set to WARN so they don't flood your console.
+            You only want to see their warnings and errors, not their debug chatter.
+        -->
+        <Logger name="org.openqa.selenium" level="WARN" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+        </Logger>
+
+        <Logger name="io.github.bonigarcia" level="WARN" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+        </Logger>
+
+        <!--
+            ROOT LOGGER
+            Catches everything not matched by the loggers above.
+            INFO level — a safe default for anything unexpected.
+        -->
+        <Root level="INFO">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>

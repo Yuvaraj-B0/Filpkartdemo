@@ -1,0 +1,15 @@
+2026-03-20 22:05:56.797 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-03-20 22:05:56.803 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-03-20 22:05:56.803 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-03-20 22:05:56.803 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-03-20 22:05:56.804 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-03-20 22:05:56.804 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-03-20 22:05:56.805 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-03-20 22:05:56.805 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-03-20 22:05:56.806 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-03-20 22:05:56.806 [INFO ] org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-03-20 22:05:56.809 [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Beqisoft\Downloads\FlipkartSeleniumBDD\Filpkartdemo\testng.xml
+
+2026-03-20 22:05:56.827 [INFO ] org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2026-03-20 22:05:56.839 [INFO ] org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4879f0f2: 0 ms

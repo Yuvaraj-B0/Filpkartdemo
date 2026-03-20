@@ -1,0 +1,37 @@
+2026-03-20 22:30:06.202 [INFO ] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Beqisoft\Downloads\FlipkartSeleniumBDD\Filpkartdemo\testng.xml
+
+2026-03-20 22:30:07.044 [INFO ] com.flipkart.stepdefinitions.Hooks - ======================================================
+2026-03-20 22:30:07.044 [INFO ] com.flipkart.stepdefinitions.Hooks - STARTING scenario: Homepage title is correct
+2026-03-20 22:30:07.045 [INFO ] com.flipkart.stepdefinitions.Hooks - Tags: [@smoke]
+2026-03-20 22:30:07.045 [INFO ] com.flipkart.stepdefinitions.Hooks - ======================================================
+2026-03-20 22:30:07.299 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Step: I launch the browser
+2026-03-20 22:30:07.302 [INFO ] com.flipkart.utils.DriverManager - Initialising ChromeDriver via WebDriverManager...
+2026-03-20 22:30:12.895 [INFO ] com.flipkart.utils.DriverManager - Browser launched successfully.
+2026-03-20 22:30:12.949 [DEBUG] com.flipkart.pages.HomePage - HomePage initialised with PageFactory.
+2026-03-20 22:30:12.955 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Step: I navigate to Flipkart
+2026-03-20 22:30:12.959 [INFO ] com.flipkart.pages.HomePage - Navigating to https://www.flipkart.com
+2026-03-20 22:30:16.020 [INFO ] com.flipkart.pages.HomePage - Page loaded. Title: Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+2026-03-20 22:30:16.215 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Step: verifying title contains 'Online Shopping'
+2026-03-20 22:30:16.434 [DEBUG] com.flipkart.pages.HomePage - getPageTitle() returned: Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+2026-03-20 22:30:16.456 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Title assertion passed. Actual: 'Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!'
+2026-03-20 22:30:16.474 [INFO ] com.flipkart.stepdefinitions.Hooks - SCENARIO PASSED: Homepage title is correct
+2026-03-20 22:30:17.131 [INFO ] com.flipkart.utils.DriverManager - Browser closed and driver removed from ThreadLocal.
+2026-03-20 22:30:17.131 [INFO ] com.flipkart.stepdefinitions.Hooks - Browser closed after scenario: Homepage title is correct
+2026-03-20 22:30:17.151 [INFO ] com.flipkart.stepdefinitions.Hooks - ======================================================
+2026-03-20 22:30:17.152 [INFO ] com.flipkart.stepdefinitions.Hooks - STARTING scenario: Search bar is visible
+2026-03-20 22:30:17.152 [INFO ] com.flipkart.stepdefinitions.Hooks - Tags: [@smoke]
+2026-03-20 22:30:17.152 [INFO ] com.flipkart.stepdefinitions.Hooks - ======================================================
+2026-03-20 22:30:17.153 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Step: I launch the browser
+2026-03-20 22:30:17.154 [INFO ] com.flipkart.utils.DriverManager - Initialising ChromeDriver via WebDriverManager...
+2026-03-20 22:30:19.655 [INFO ] com.flipkart.utils.DriverManager - Browser launched successfully.
+2026-03-20 22:30:19.658 [DEBUG] com.flipkart.pages.HomePage - HomePage initialised with PageFactory.
+2026-03-20 22:30:19.659 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Step: I navigate to Flipkart
+2026-03-20 22:30:19.659 [INFO ] com.flipkart.pages.HomePage - Navigating to https://www.flipkart.com
+2026-03-20 22:30:23.890 [INFO ] com.flipkart.pages.HomePage - Page loaded. Title: Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+2026-03-20 22:30:23.940 [INFO ] com.flipkart.stepdefinitions.FlipkartSteps - Step: verifying search bar is visible
+2026-03-20 22:30:24.729 [INFO ] com.flipkart.pages.HomePage - Search bar visible: true
+2026-03-20 22:30:24.732 [INFO ] com.flipkart.stepdefinitions.Hooks - SCENARIO PASSED: Search bar is visible
+2026-03-20 22:30:25.656 [INFO ] com.flipkart.utils.DriverManager - Browser closed and driver removed from ThreadLocal.
+2026-03-20 22:30:25.657 [INFO ] com.flipkart.stepdefinitions.Hooks - Browser closed after scenario: Search bar is visible
+2026-03-20 22:30:26.439 [INFO ] com.flipkart.stepdefinitions.Hooks - ExtentReports flushed — report written to target/reports/ExtentReport.html
